@@ -5,7 +5,12 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 require(ReplicatedStorage.Remotes)
 
 -- Services are registered here as [SERVER] tasks are implemented.
-local services = script.Parent:WaitForChild("services")
+-- Rojo maps src/Server into the Script itself, so sibling folders live under
+-- the script. Fall back to Parent for a plain folder mapping.
+local services = script:FindFirstChild("services") or script.Parent:FindFirstChild("services")
+if not services then
+	error("Server bootstrap: could not find the services folder")
+end
 local DataService = require(services:WaitForChild("DataService"))
 local HeroService = require(services:WaitForChild("HeroService"))
 local WaveService = require(services:WaitForChild("WaveService"))
