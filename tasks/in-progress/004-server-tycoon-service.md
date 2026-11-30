@@ -15,3 +15,6 @@ Build and run the personal base machinery loop entirely on the server.
 
 ## Notes
 Depends on 001, 005. Keep the pure payout formula testable.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T13:20:30Z
