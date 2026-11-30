@@ -15,3 +15,6 @@ Handle `RequestUpgrade` with strict server-side validation and cost deduction.
 
 ## Notes
 Depends on 001. Do not trust any number in `UpgradeRequest` other than `category` and `key`.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T13:30:30Z
