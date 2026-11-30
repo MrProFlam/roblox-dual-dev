@@ -14,3 +14,6 @@ Handle `SelectHero`: validate the hero id, persist it, and broadcast the resulti
 
 ## Notes
 Depends on task 001. Keep validation pure so it can be unit tested.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T13:00:30Z

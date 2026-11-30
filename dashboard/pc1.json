@@ -1,21 +1,20 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T12:55:07Z",
-  "phase": "blocked",
-  "currentTask": "[SERVER] DataService: DataStore load/save with safe defaults",
-  "lastAction": "Heartbeat: task 001 still claimed and blocked on integrator task 020 (Lune runner paths). Phase remains blocked, not idle.",
-  "lastCommit": "3dabca8",
-  "blocked": true,
-  "error": "Lune runner cannot load any spec files (tests/init.luau uses ./tests/ prefix and .luau suffix)",
+  "updatedAt": "2026-11-30T13:00:33Z",
+  "phase": "claiming",
+  "currentTask": "[SERVER] Hero selection handler",
+  "lastAction": "Claimed tasks/todo/002-server-hero-select.md and moved it to tasks/in-progress/.",
+  "lastCommit": null,
+  "blocked": false,
+  "error": null,
   "events": [
-    { "ts": "2026-11-30T12:21:29Z", "phase": "idle", "message": "PC1 setup complete; awaiting first /pc1 worker run" },
-    { "ts": "2026-11-30T12:25:04Z", "phase": "heartbeat", "message": "Heartbeat — no task claimed; idle" },
-    { "ts": "2026-11-30T12:45:41Z", "phase": "heartbeat", "message": "Heartbeat — no task claimed; idle" },
     { "ts": "2026-11-30T12:47:50Z", "phase": "pulling", "message": "Worker run started; git pull --ff-only origin main OK" },
     { "ts": "2026-11-30T12:48:12Z", "phase": "claiming", "message": "Claimed [SERVER] DataService: DataStore load/save with safe defaults" },
     { "ts": "2026-11-30T12:50:40Z", "phase": "linting", "message": "5/5 spec tests pass; selene/stylua clean; full suite blocked by PC2-owned runner" },
     { "ts": "2026-11-30T12:51:06Z", "phase": "blocked", "message": "Task blocked on Lune runner bug; integrator task 020 filed" },
-    { "ts": "2026-11-30T12:55:07Z", "phase": "heartbeat", "message": "Heartbeat — task 001 claimed and blocked; phase stays blocked" }
+    { "ts": "2026-11-30T12:55:07Z", "phase": "heartbeat", "message": "Heartbeat — task 001 claimed and blocked; phase stays blocked" },
+    { "ts": "2026-11-30T13:00:12Z", "phase": "pulling", "message": "New worker run; pull OK; task 001 still blocked, moving to task 002" },
+    { "ts": "2026-11-30T13:00:33Z", "phase": "claiming", "message": "Claimed [SERVER] Hero selection handler" }
   ]
 }
