@@ -19,3 +19,7 @@ Result: every spec fails to load and `lune run tests` exits 1.
 
 ## Notes
 This blocks the acceptance criterion of `[SERVER] 001 DataService`. PC1 does not edit `tests/init.luau` because it is outside its lane.
+
+Resolved-by: integrator
+Resolved-at: 2026-11-30T14:44:42Z
+Resolution: tests/init.luau now uses ./tests prefix with .luau suffix stripped; client spec require paths normalized. lune run tests passes 66/66.

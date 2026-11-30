@@ -19,3 +19,7 @@ Key format: `player_<UserId>`. Do not use `DataStoreService` in tests — isolat
 Claimed-by: PC1
 Claimed-at: 2026-11-30T12:48:10Z
 Blocked: Lune runner path bug in tests/init.luau (PC2-owned) — see tasks/todo/020-integrator-fix-lune-runner.md
+
+Completed-by: PC1
+Completed-at: 2026-11-30T14:44:42Z
+Summary: Implementation committed and verified; lune run tests passes 66/66.

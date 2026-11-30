@@ -19,3 +19,7 @@ Depends on 001, 007, 008. Implement the hitbox test helper as a pure function wh
 Claimed-by: PC1
 Claimed-at: 2026-11-30T13:40:30Z
 Blocked: `lune run tests` fails on shared runner paths (integrator task 020). Implementation complete; 23/23 server specs pass via local runner.
+
+Completed-by: PC1
+Completed-at: 2026-11-30T14:44:42Z
+Summary: Implementation committed and verified; lune run tests passes 66/66.

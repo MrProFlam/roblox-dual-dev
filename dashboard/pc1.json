@@ -1,18 +1,18 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T14:40:08Z",
+  "updatedAt": "2026-11-30T14:45:10Z",
   "phase": "idle",
   "currentTask": null,
-  "lastAction": "No [SERVER] tasks available in tasks/todo/. Pull OK. Worker idle; 10 server tasks remain blocked in backlog on integrator task 020.",
-  "lastCommit": null,
+  "lastAction": "Heartbeat: no task claimed. Integrator fix applied (66/66 tests pass), all 10 server tasks and task 020 moved to done. PC1 idle with an empty queue.",
+  "lastCommit": "fd0be39",
   "blocked": false,
   "error": null,
   "events": [
     { "ts": "2026-11-30T14:20:10Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle pending integrator task 020" },
     { "ts": "2026-11-30T14:25:06Z", "phase": "heartbeat", "message": "Heartbeat — idle; 10 tasks remain blocked in backlog on integrator task 020" },
     { "ts": "2026-11-30T14:30:08Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle" },
-    { "ts": "2026-11-30T14:35:07Z", "phase": "heartbeat", "message": "Heartbeat — idle; empty server queue" },
-    { "ts": "2026-11-30T14:40:08Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle" }
+    { "ts": "2026-11-30T14:44:55Z", "phase": "done", "message": "Integrator task 020 resolved; 66/66 tests pass; all 10 server tasks moved to done" },
+    { "ts": "2026-11-30T14:45:10Z", "phase": "heartbeat", "message": "Heartbeat — idle; all tasks complete, empty queue" }
   ]
 }
