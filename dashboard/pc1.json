@@ -1,14 +1,15 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T12:21:29Z",
+  "updatedAt": "2026-11-30T12:25:04Z",
   "phase": "idle",
   "currentTask": null,
-  "lastAction": "Automations installed. Worker triggers every 10 minutes, heartbeat every 5 minutes. Toolchain verified: selene, stylua, lune, rojo all present.",
+  "lastAction": "Heartbeat: no task claimed; PC1 idle and awaiting the next /pc1 worker run.",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
-    { "ts": "2026-11-30T12:21:29Z", "phase": "idle", "message": "PC1 setup complete; awaiting first /pc1 worker run" }
+    { "ts": "2026-11-30T12:21:29Z", "phase": "idle", "message": "PC1 setup complete; awaiting first /pc1 worker run" },
+    { "ts": "2026-11-30T12:25:04Z", "phase": "heartbeat", "message": "Heartbeat — no task claimed; idle" }
   ]
 }
