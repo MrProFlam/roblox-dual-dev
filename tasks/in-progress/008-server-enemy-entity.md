@@ -18,3 +18,4 @@ Depends on 003. No external assets — parts only.
 
 Claimed-by: PC1
 Claimed-at: 2026-11-30T13:57:50Z
+Blocked: `lune run tests` fails on shared runner paths (integrator task 020). Implementation complete; 29/29 server specs pass via local runner.

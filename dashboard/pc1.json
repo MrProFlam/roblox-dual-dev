@@ -1,18 +1,17 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:59:24Z",
-  "phase": "linting",
+  "updatedAt": "2026-11-30T13:59:42Z",
+  "phase": "blocked",
   "currentTask": "[SERVER] Enemy entity, part-built models, and AI",
-  "lastAction": "Enemy entity and EnemyService implemented with part-built models, chase/attack AI, health bars, snapshots and death reporting. 29/29 server specs pass via local runner; selene and stylua clean. Full runner still broken (integrator task 020).",
-  "lastCommit": null,
-  "blocked": false,
-  "error": null,
+  "lastAction": "Enemy entity committed as ddd513d. Blocked only by shared Lune runner bug (integrator task 020); 29/29 server specs pass locally.",
+  "lastCommit": "ddd513d",
+  "blocked": true,
+  "error": "Lune runner cannot load any spec files (tests/init.luau uses ./tests/ prefix and .luau suffix)",
   "events": [
-    { "ts": "2026-11-30T13:53:10Z", "phase": "blocked", "message": "Task 007 implementation committed; blocked on integrator task 020" },
-    { "ts": "2026-11-30T13:55:08Z", "phase": "heartbeat", "message": "Heartbeat — seven PC1 tasks claimed and blocked; phase stays blocked" },
     { "ts": "2026-11-30T13:57:36Z", "phase": "pulling", "message": "Manual /pc1 run; pull OK; moving to task 008" },
     { "ts": "2026-11-30T13:57:48Z", "phase": "claiming", "message": "Claimed [SERVER] Enemy entity, part-built models, and AI" },
-    { "ts": "2026-11-30T13:59:24Z", "phase": "linting", "message": "29/29 server specs pass; selene/stylua clean; full runner still broken" }
+    { "ts": "2026-11-30T13:59:24Z", "phase": "linting", "message": "29/29 server specs pass; selene/stylua clean; full runner still broken" },
+    { "ts": "2026-11-30T13:59:42Z", "phase": "blocked", "message": "Task 008 implementation committed; blocked on integrator task 020" }
   ]
 }
