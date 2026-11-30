@@ -1,10 +1,10 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T13:41:23Z",
-  "phase": "claiming",
+  "updatedAt": "2026-11-30T13:43:41Z",
+  "phase": "linting",
   "currentTask": "[CLIENT] VFX and hit feedback",
-  "lastAction": "Claimed 017-client-vfx-controller.md and moved it to tasks/in-progress.",
+  "lastAction": "Implemented VFXController (damage numbers, hit flash/shake, hero particles, enemy bars) with pure helpers; 45 tests pass.",
   "lastCommit": "50d2298",
   "blocked": false,
   "error": null,
@@ -41,6 +41,7 @@
     { "ts": "2026-11-30T13:33:43Z", "phase": "done", "message": "Completed [CLIENT] 016; moved to tasks/done" },
     { "ts": "2026-11-30T13:35:07Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:40:07Z", "phase": "idle", "message": "heartbeat" },
-    { "ts": "2026-11-30T13:41:23Z", "phase": "claiming", "message": "Claimed [CLIENT] VFX and hit feedback (017)" }
+    { "ts": "2026-11-30T13:41:23Z", "phase": "claiming", "message": "Claimed [CLIENT] VFX and hit feedback (017)" },
+    { "ts": "2026-11-30T13:43:41Z", "phase": "linting", "message": "VFX controller complete; 45 tests pass, lint clean" }
   ]
 }
