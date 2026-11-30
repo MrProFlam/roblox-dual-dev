@@ -19,3 +19,4 @@ Depends on 001, 006, 008. Keep a registry table so adding a power is one line.
 
 Claimed-by: PC1
 Claimed-at: 2026-11-30T13:50:30Z
+Blocked: `lune run tests` fails on shared runner paths (integrator task 020). Implementation complete; 26/26 server specs pass via local runner.

@@ -1,18 +1,17 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:52:53Z",
-  "phase": "linting",
+  "updatedAt": "2026-11-30T13:53:10Z",
+  "phase": "blocked",
   "currentTask": "[SERVER] AbilityService framework and per-hero power execution",
-  "lastAction": "AbilityService implemented with slot gating, cooldowns, rank-scaled power damage, status effects and zones. 26/26 server specs pass via local runner; selene and stylua clean. Full runner still broken (integrator task 020).",
-  "lastCommit": null,
-  "blocked": false,
-  "error": null,
+  "lastAction": "AbilityService committed as 01b05e4. Blocked only by shared Lune runner bug (integrator task 020); 26/26 server specs pass locally.",
+  "lastCommit": "01b05e4",
+  "blocked": true,
+  "error": "Lune runner cannot load any spec files (tests/init.luau uses ./tests/ prefix and .luau suffix)",
   "events": [
-    { "ts": "2026-11-30T13:42:14Z", "phase": "blocked", "message": "Task 006 implementation committed; blocked on integrator task 020" },
-    { "ts": "2026-11-30T13:45:06Z", "phase": "heartbeat", "message": "Heartbeat — six PC1 tasks claimed and blocked; phase stays blocked" },
     { "ts": "2026-11-30T13:50:12Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 007" },
     { "ts": "2026-11-30T13:50:27Z", "phase": "claiming", "message": "Claimed [SERVER] AbilityService framework and per-hero power execution" },
-    { "ts": "2026-11-30T13:52:53Z", "phase": "linting", "message": "26/26 server specs pass; selene/stylua clean; full runner still broken" }
+    { "ts": "2026-11-30T13:52:53Z", "phase": "linting", "message": "26/26 server specs pass; selene/stylua clean; full runner still broken" },
+    { "ts": "2026-11-30T13:53:10Z", "phase": "blocked", "message": "Task 007 implementation committed; blocked on integrator task 020" }
   ]
 }
