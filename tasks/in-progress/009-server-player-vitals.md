@@ -14,3 +14,6 @@ Track player vitals and keep every client's `GameState` current.
 
 ## Notes
 Depends on 001, 003.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T14:00:25Z
