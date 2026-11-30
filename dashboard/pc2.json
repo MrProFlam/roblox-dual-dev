@@ -1,8 +1,8 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T13:33:43Z",
-  "phase": "done",
+  "updatedAt": "2026-11-30T13:35:07Z",
+  "phase": "idle",
   "currentTask": null,
   "lastAction": "Completed [CLIENT] R15 animation controller; pushed 50d2298.",
   "lastCommit": "50d2298",
@@ -38,6 +38,7 @@
     { "ts": "2026-11-30T13:30:06Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:30:56Z", "phase": "claiming", "message": "Claimed [CLIENT] Animation controller (016)" },
     { "ts": "2026-11-30T13:32:50Z", "phase": "linting", "message": "Animation controller complete; 38 tests pass, lint clean" },
-    { "ts": "2026-11-30T13:33:43Z", "phase": "done", "message": "Completed [CLIENT] 016; moved to tasks/done" }
+    { "ts": "2026-11-30T13:33:43Z", "phase": "done", "message": "Completed [CLIENT] 016; moved to tasks/done" },
+    { "ts": "2026-11-30T13:35:07Z", "phase": "idle", "message": "heartbeat" }
   ]
 }
