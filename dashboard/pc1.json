@@ -1,10 +1,10 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:12:15Z",
+  "updatedAt": "2026-11-30T13:15:05Z",
   "phase": "blocked",
   "currentTask": "[SERVER] WaveService: prep timer, waves, difficulty, announcements",
-  "lastAction": "WaveService committed as 5d0d6ce. Blocked only by shared Lune runner bug (integrator task 020); 12/12 server specs pass locally.",
+  "lastAction": "Heartbeat: tasks 001, 002 and 003 still claimed and blocked on integrator task 020. Phase stays blocked, not idle. PC2 has claimed [CLIENT] 014.",
   "lastCommit": "5d0d6ce",
   "blocked": true,
   "error": "Lune runner cannot load any spec files (tests/init.luau uses ./tests/ prefix and .luau suffix)",
@@ -12,6 +12,7 @@
     { "ts": "2026-11-30T13:10:10Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 003" },
     { "ts": "2026-11-30T13:10:30Z", "phase": "claiming", "message": "Claimed [SERVER] WaveService: prep timer, waves, difficulty, announcements" },
     { "ts": "2026-11-30T13:11:55Z", "phase": "linting", "message": "12/12 server specs pass; selene/stylua clean; full runner still broken" },
-    { "ts": "2026-11-30T13:12:15Z", "phase": "blocked", "message": "Task 003 implementation committed; blocked on integrator task 020" }
+    { "ts": "2026-11-30T13:12:15Z", "phase": "blocked", "message": "Task 003 implementation committed; blocked on integrator task 020" },
+    { "ts": "2026-11-30T13:15:05Z", "phase": "heartbeat", "message": "Heartbeat — three PC1 tasks claimed and blocked; phase stays blocked" }
   ]
 }
