@@ -1,7 +1,7 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T14:15:09Z",
+  "updatedAt": "2026-11-30T14:20:43Z",
   "phase": "idle",
   "currentTask": null,
   "lastAction": "No [CLIENT] tasks available; worker idle.",
@@ -57,6 +57,7 @@
     { "ts": "2026-11-30T14:07:59Z", "phase": "done", "message": "Completed [CLIENT] 019; moved to tasks/done" },
     { "ts": "2026-11-30T14:10:28Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T14:11:53Z", "phase": "idle", "message": "No [CLIENT] tasks available; worker idle" },
-    { "ts": "2026-11-30T14:15:09Z", "phase": "idle", "message": "heartbeat" }
+    { "ts": "2026-11-30T14:15:09Z", "phase": "idle", "message": "heartbeat" },
+    { "ts": "2026-11-30T14:20:43Z", "phase": "idle", "message": "heartbeat" }
   ]
 }
