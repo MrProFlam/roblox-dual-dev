@@ -1,18 +1,18 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T14:30:08Z",
+  "updatedAt": "2026-11-30T14:35:07Z",
   "phase": "idle",
   "currentTask": null,
-  "lastAction": "No [SERVER] tasks available in tasks/todo/. Pull OK. Worker idle; 10 server tasks remain blocked in backlog on integrator task 020.",
+  "lastAction": "Heartbeat: no active task; worker idle with an empty [SERVER] queue. 10 tasks remain blocked in backlog on integrator task 020.",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
-    { "ts": "2026-11-30T14:11:35Z", "phase": "blocked", "message": "Task 010 committed; all 10 tasks blocked on integrator task 020" },
     { "ts": "2026-11-30T14:15:05Z", "phase": "heartbeat", "message": "Heartbeat — all 10 server tasks claimed and blocked; worker has no tasks left" },
     { "ts": "2026-11-30T14:20:10Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle pending integrator task 020" },
     { "ts": "2026-11-30T14:25:06Z", "phase": "heartbeat", "message": "Heartbeat — idle; 10 tasks remain blocked in backlog on integrator task 020" },
-    { "ts": "2026-11-30T14:30:08Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle" }
+    { "ts": "2026-11-30T14:30:08Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle" },
+    { "ts": "2026-11-30T14:35:07Z", "phase": "heartbeat", "message": "Heartbeat — idle; empty server queue" }
   ]
 }
