@@ -1,6 +1,5 @@
 -- Upgrade menu (U). Sends only { category, key } intents; costs and ranks stay server-owned.
 local Players = game:GetService("Players")
-local UserInputService = game:GetService("UserInputService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local Shared = ReplicatedStorage:WaitForChild("Shared")
@@ -138,15 +137,16 @@ function UpgradeGui.Start(stateController, upgrade)
 		setTab("Powers")
 	end)
 
-	UserInputService.InputBegan:Connect(function(input, processed)
-		if processed or input.KeyCode ~= Enum.KeyCode.U then
-			return
-		end
+	function UpgradeGui.Toggle()
 		screen.Enabled = not screen.Enabled
 		if screen.Enabled then
 			rebuild()
 		end
-	end)
+	end
+
+	function UpgradeGui.IsOpen()
+		return screen.Enabled
+	end
 
 	stateController.OnStateChanged(function()
 		if screen.Enabled then
