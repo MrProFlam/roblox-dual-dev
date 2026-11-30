@@ -160,6 +160,14 @@ function WaveService.CurrentWave(player)
 	return session and session.wave or 0
 end
 
+function WaveService.GetTiming(player)
+	local session = sessions[player.UserId]
+	if not session then
+		return Enums.Phase.HeroSelect, 0, Config.PrepSeconds
+	end
+	return session.phase, session.wave, session.secondsRemaining
+end
+
 function WaveService.Start()
 	if started then
 		return

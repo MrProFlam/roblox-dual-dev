@@ -1,17 +1,17 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:30:27Z",
-  "phase": "claiming",
+  "updatedAt": "2026-11-30T13:31:33Z",
+  "phase": "linting",
   "currentTask": "[SERVER] Upgrade request validation and purchase",
-  "lastAction": "Claimed tasks/todo/005-server-upgrade-handler.md and moved it to tasks/in-progress/.",
+  "lastAction": "UpgradeService implemented with strict request validation, server-resolved costs, slot gating, and state broadcast. 20/20 server specs pass via local runner; selene and stylua clean. Full runner still broken (integrator task 020).",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
-    { "ts": "2026-11-30T13:21:56Z", "phase": "blocked", "message": "Task 004 implementation committed; blocked on integrator task 020" },
     { "ts": "2026-11-30T13:25:07Z", "phase": "heartbeat", "message": "Heartbeat — tasks 001-004 claimed and blocked; phase stays blocked" },
     { "ts": "2026-11-30T13:30:13Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 005" },
-    { "ts": "2026-11-30T13:30:27Z", "phase": "claiming", "message": "Claimed [SERVER] Upgrade request validation and purchase" }
+    { "ts": "2026-11-30T13:30:27Z", "phase": "claiming", "message": "Claimed [SERVER] Upgrade request validation and purchase" },
+    { "ts": "2026-11-30T13:31:33Z", "phase": "linting", "message": "20/20 server specs pass; selene/stylua clean; full runner still broken" }
   ]
 }
