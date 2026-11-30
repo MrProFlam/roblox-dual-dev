@@ -1,8 +1,8 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T13:08:53Z",
-  "phase": "done",
+  "updatedAt": "2026-11-30T13:10:06Z",
+  "phase": "idle",
   "currentTask": null,
   "lastAction": "Completed [CLIENT] HUD; pushed c2349ce.",
   "lastCommit": "c2349ce",
@@ -25,6 +25,7 @@
     { "ts": "2026-11-30T13:05:10Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:06:01Z", "phase": "claiming", "message": "Claimed [CLIENT] HUD (013)" },
     { "ts": "2026-11-30T13:08:15Z", "phase": "linting", "message": "HUD implementation complete; 20 tests pass, lint clean" },
-    { "ts": "2026-11-30T13:08:53Z", "phase": "done", "message": "Completed [CLIENT] 013; moved to tasks/done" }
+    { "ts": "2026-11-30T13:08:53Z", "phase": "done", "message": "Completed [CLIENT] 013; moved to tasks/done" },
+    { "ts": "2026-11-30T13:10:06Z", "phase": "idle", "message": "heartbeat" }
   ]
 }
