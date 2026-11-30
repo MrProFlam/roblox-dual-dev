@@ -1,7 +1,7 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T14:45:12Z",
+  "updatedAt": "2026-11-30T14:50:24Z",
   "phase": "idle",
   "currentTask": null,
   "lastAction": "No [CLIENT] tasks available; worker idle.",
@@ -9,7 +9,6 @@
   "blocked": false,
   "error": null,
   "events": [
-    { "ts": "2026-11-30T12:47:09Z", "phase": "linting", "message": "Implementation complete; all lane lint gates passed" },
     { "ts": "2026-11-30T12:48:06Z", "phase": "done", "message": "Completed [CLIENT] 011; moved to tasks/done" },
     { "ts": "2026-11-30T12:50:07Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T12:50:36Z", "phase": "claiming", "message": "Claimed [CLIENT] Hero Select screen (012)" },
@@ -58,6 +57,7 @@
     { "ts": "2026-11-30T14:30:15Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T14:35:44Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T14:41:28Z", "phase": "idle", "message": "heartbeat" },
-    { "ts": "2026-11-30T14:45:12Z", "phase": "idle", "message": "heartbeat" }
+    { "ts": "2026-11-30T14:45:12Z", "phase": "idle", "message": "heartbeat" },
+    { "ts": "2026-11-30T14:50:24Z", "phase": "idle", "message": "Manual /pc2 run: no [CLIENT] tasks available" }
   ]
 }
