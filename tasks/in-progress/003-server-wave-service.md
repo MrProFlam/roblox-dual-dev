@@ -16,3 +16,6 @@ Server-owned wave manager implementing the 5-minute prep / wave loop.
 
 ## Notes
 Use `RunService.Heartbeat` or a tick-based accumulator, no `wait()` loops with hard-coded timing. Depends on 001, 008.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T13:10:30Z

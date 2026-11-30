@@ -1,20 +1,17 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:05:06Z",
-  "phase": "blocked",
-  "currentTask": "[SERVER] Hero selection handler",
-  "lastAction": "Heartbeat: tasks 001 and 002 still claimed and blocked on integrator task 020. Phase stays blocked, not idle.",
-  "lastCommit": "a22388e",
-  "blocked": true,
-  "error": "Lune runner cannot load any spec files (tests/init.luau uses ./tests/ prefix and .luau suffix)",
+  "updatedAt": "2026-11-30T13:10:30Z",
+  "phase": "claiming",
+  "currentTask": "[SERVER] WaveService: prep timer, waves, difficulty, announcements",
+  "lastAction": "Claimed tasks/todo/003-server-wave-service.md and moved it to tasks/in-progress/.",
+  "lastCommit": null,
+  "blocked": false,
+  "error": null,
   "events": [
-    { "ts": "2026-11-30T12:51:06Z", "phase": "blocked", "message": "Task blocked on Lune runner bug; integrator task 020 filed" },
-    { "ts": "2026-11-30T12:55:07Z", "phase": "heartbeat", "message": "Heartbeat — task 001 claimed and blocked; phase stays blocked" },
-    { "ts": "2026-11-30T13:00:12Z", "phase": "pulling", "message": "New worker run; pull OK; task 001 still blocked, moving to task 002" },
-    { "ts": "2026-11-30T13:00:33Z", "phase": "claiming", "message": "Claimed [SERVER] Hero selection handler" },
-    { "ts": "2026-11-30T13:02:01Z", "phase": "linting", "message": "8/8 server specs pass; selene/stylua clean; full runner still broken" },
     { "ts": "2026-11-30T13:02:16Z", "phase": "blocked", "message": "Task 002 implementation committed; blocked on integrator task 020" },
-    { "ts": "2026-11-30T13:05:06Z", "phase": "heartbeat", "message": "Heartbeat — tasks 001 and 002 claimed and blocked; phase stays blocked" }
+    { "ts": "2026-11-30T13:05:06Z", "phase": "heartbeat", "message": "Heartbeat — tasks 001 and 002 claimed and blocked; phase stays blocked" },
+    { "ts": "2026-11-30T13:10:10Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 003" },
+    { "ts": "2026-11-30T13:10:30Z", "phase": "claiming", "message": "Claimed [SERVER] WaveService: prep timer, waves, difficulty, announcements" }
   ]
 }
