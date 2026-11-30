@@ -11,11 +11,13 @@ local heroes = require(Shared:WaitForChild("heroes"))
 local controllers = script.Parent:WaitForChild("controllers")
 local StateController = require(controllers:WaitForChild("StateController"))
 local InputController = require(controllers:WaitForChild("InputController"))
+local AnimationController = require(controllers:WaitForChild("AnimationController"))
 
 local util = controllers:WaitForChild("util")
 local format = require(util:WaitForChild("format"))
 local upgrade = require(util:WaitForChild("upgrade"))
 local cooldown = require(util:WaitForChild("cooldown"))
+local animation = require(util:WaitForChild("animation"))
 
 local playerGui = Players.LocalPlayer:WaitForChild("PlayerGui")
 local HeroSelectGui = require(playerGui:WaitForChild("HeroSelectGui"))
@@ -37,3 +39,5 @@ InputController.Start({
 	cooldown = cooldown,
 	slotEnabled = format.SlotEnabled,
 })
+
+AnimationController.Start(StateController, animation)
