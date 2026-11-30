@@ -15,3 +15,6 @@ A `src/Server/services/DataService.luau` module that loads and saves `PlayerData
 
 ## Notes
 Key format: `player_<UserId>`. Do not use `DataStoreService` in tests — isolate pure helpers into functions the test can call.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T12:48:10Z

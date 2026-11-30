@@ -1,16 +1,18 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T12:45:41Z",
-  "phase": "idle",
-  "currentTask": null,
-  "lastAction": "Heartbeat: no task claimed; PC1 idle and awaiting the next /pc1 worker run.",
+  "updatedAt": "2026-11-30T12:48:12Z",
+  "phase": "claiming",
+  "currentTask": "[SERVER] DataService: DataStore load/save with safe defaults",
+  "lastAction": "Claimed tasks/todo/001-server-data-service.md and moved it to tasks/in-progress/.",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
     { "ts": "2026-11-30T12:21:29Z", "phase": "idle", "message": "PC1 setup complete; awaiting first /pc1 worker run" },
     { "ts": "2026-11-30T12:25:04Z", "phase": "heartbeat", "message": "Heartbeat — no task claimed; idle" },
-    { "ts": "2026-11-30T12:45:41Z", "phase": "heartbeat", "message": "Heartbeat — no task claimed; idle" }
+    { "ts": "2026-11-30T12:45:41Z", "phase": "heartbeat", "message": "Heartbeat — no task claimed; idle" },
+    { "ts": "2026-11-30T12:47:50Z", "phase": "pulling", "message": "Worker run started; git pull --ff-only origin main OK" },
+    { "ts": "2026-11-30T12:48:12Z", "phase": "claiming", "message": "Claimed [SERVER] DataService: DataStore load/save with safe defaults" }
   ]
 }
