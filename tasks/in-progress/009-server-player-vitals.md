@@ -17,3 +17,4 @@ Depends on 001, 003.
 
 Claimed-by: PC1
 Claimed-at: 2026-11-30T14:00:25Z
+Blocked: `lune run tests` fails on shared runner paths (integrator task 020). Implementation complete; 32/32 server specs pass via local runner.
