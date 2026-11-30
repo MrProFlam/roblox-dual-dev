@@ -1,11 +1,11 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T13:27:49Z",
-  "phase": "linting",
-  "currentTask": "[CLIENT] Ability input controller (keys 1-4 and U)",
-  "lastAction": "Implemented InputController with intent-only UseAbility, local cooldown overlays, and input gating; 34 tests pass.",
-  "lastCommit": "7405dec",
+  "updatedAt": "2026-11-30T13:28:39Z",
+  "phase": "done",
+  "currentTask": null,
+  "lastAction": "Completed [CLIENT] Ability input controller; pushed 776a33b.",
+  "lastCommit": "776a33b",
   "blocked": false,
   "error": null,
   "events": [
@@ -33,6 +33,7 @@
     { "ts": "2026-11-30T13:15:06Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:24:44Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:26:06Z", "phase": "claiming", "message": "Claimed [CLIENT] Ability input controller (015)" },
-    { "ts": "2026-11-30T13:27:49Z", "phase": "linting", "message": "Input controller complete; 34 tests pass, lint clean" }
+    { "ts": "2026-11-30T13:27:49Z", "phase": "linting", "message": "Input controller complete; 34 tests pass, lint clean" },
+    { "ts": "2026-11-30T13:28:39Z", "phase": "done", "message": "Completed [CLIENT] 015; moved to tasks/done" }
   ]
 }
