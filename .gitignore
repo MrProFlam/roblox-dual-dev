@@ -1,0 +1,20 @@
+# Generated Roblox place files (Studio binaries — not source)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo local overrides
+*.local.toml
+rojo.toml.local
+
+# Secrets
+.env
+*.env
+credentials*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
