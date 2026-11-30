@@ -1,11 +1,11 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T13:53:25Z",
-  "phase": "linting",
-  "currentTask": "[CLIENT] Visible base tier upgrades",
-  "lastAction": "Implemented BaseVisualController with tier parts, droppers, animated belt, and pure helpers; 51 tests pass.",
-  "lastCommit": "4c37bab",
+  "updatedAt": "2026-11-30T13:54:27Z",
+  "phase": "done",
+  "currentTask": null,
+  "lastAction": "Completed [CLIENT] Visible base tier upgrades; pushed f9f3ed7.",
+  "lastCommit": "f9f3ed7",
   "blocked": false,
   "error": null,
   "events": [
@@ -47,6 +47,7 @@
     { "ts": "2026-11-30T13:45:20Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:50:19Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:51:25Z", "phase": "claiming", "message": "Claimed [CLIENT] Visible base tier upgrades (018)" },
-    { "ts": "2026-11-30T13:53:25Z", "phase": "linting", "message": "Base visuals complete; 51 tests pass, lint clean" }
+    { "ts": "2026-11-30T13:53:25Z", "phase": "linting", "message": "Base visuals complete; 51 tests pass, lint clean" },
+    { "ts": "2026-11-30T13:54:27Z", "phase": "done", "message": "Completed [CLIENT] 018; moved to tasks/done" }
   ]
 }
