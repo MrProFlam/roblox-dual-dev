@@ -16,3 +16,6 @@ A single framework module plus one module per hero power, all server-validated.
 
 ## Notes
 Depends on 001, 006, 008. Keep a registry table so adding a power is one line.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T13:50:30Z

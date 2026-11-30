@@ -1,18 +1,17 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:45:06Z",
-  "phase": "blocked",
-  "currentTask": "[SERVER] CombatService: Punch hitbox, damage, knockback, feedback",
-  "lastAction": "Heartbeat: tasks 001-006 still claimed and blocked on integrator task 020. Phase stays blocked, not idle. PC2 has claimed [CLIENT] 017.",
-  "lastCommit": "734a49d",
-  "blocked": true,
-  "error": "Lune runner cannot load any spec files (tests/init.luau uses ./tests/ prefix and .luau suffix)",
+  "updatedAt": "2026-11-30T13:50:27Z",
+  "phase": "claiming",
+  "currentTask": "[SERVER] AbilityService framework and per-hero power execution",
+  "lastAction": "Claimed tasks/todo/007-server-ability-service.md and moved it to tasks/in-progress/.",
+  "lastCommit": null,
+  "blocked": false,
+  "error": null,
   "events": [
-    { "ts": "2026-11-30T13:40:13Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 006" },
-    { "ts": "2026-11-30T13:40:25Z", "phase": "claiming", "message": "Claimed [SERVER] CombatService: Punch hitbox, damage, knockback, feedback" },
-    { "ts": "2026-11-30T13:41:51Z", "phase": "linting", "message": "23/23 server specs pass; selene/stylua clean; full runner still broken" },
     { "ts": "2026-11-30T13:42:14Z", "phase": "blocked", "message": "Task 006 implementation committed; blocked on integrator task 020" },
-    { "ts": "2026-11-30T13:45:06Z", "phase": "heartbeat", "message": "Heartbeat — six PC1 tasks claimed and blocked; phase stays blocked" }
+    { "ts": "2026-11-30T13:45:06Z", "phase": "heartbeat", "message": "Heartbeat — six PC1 tasks claimed and blocked; phase stays blocked" },
+    { "ts": "2026-11-30T13:50:12Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 007" },
+    { "ts": "2026-11-30T13:50:27Z", "phase": "claiming", "message": "Claimed [SERVER] AbilityService framework and per-hero power execution" }
   ]
 }
