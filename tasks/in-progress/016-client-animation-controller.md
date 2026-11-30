@@ -15,3 +15,5 @@ Play custom Action-priority animations over the standard Roblox R15 defaults.
 
 ## Notes
 Depends on 011. Do not edit `src/Shared/animations.luau`.
+Claimed-by: PC2
+Claimed-at: 2026-11-30T13:30:56Z
