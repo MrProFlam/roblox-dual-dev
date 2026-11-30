@@ -1,16 +1,17 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T12:35:07Z",
-  "phase": "idle",
-  "currentTask": null,
-  "lastAction": "Worker setup complete; awaiting first [CLIENT] task.",
+  "updatedAt": "2026-11-30T12:44:42Z",
+  "phase": "claiming",
+  "currentTask": "[CLIENT] State receiver and remote wiring",
+  "lastAction": "Claimed 011-client-state-receiver.md and moved it to tasks/in-progress.",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
     { "ts": "2026-11-30T00:00:00Z", "phase": "idle", "message": "Dashboard initialized" },
     { "ts": "2026-11-30T12:29:18Z", "phase": "idle", "message": "Worker setup complete; awaiting first [CLIENT] task" },
-    { "ts": "2026-11-30T12:35:07Z", "phase": "idle", "message": "heartbeat" }
+    { "ts": "2026-11-30T12:35:07Z", "phase": "idle", "message": "heartbeat" },
+    { "ts": "2026-11-30T12:44:42Z", "phase": "claiming", "message": "Claimed [CLIENT] State receiver and remote wiring (011)" }
   ]
 }

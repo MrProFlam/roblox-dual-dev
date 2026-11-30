@@ -14,3 +14,5 @@ A `src/Client/controllers/StateController.luau` that owns all server→client re
 
 ## Notes
 Do not edit `src/Shared/**`. Depends on the frozen contract only.
+Claimed-by: PC2
+Claimed-at: 2026-11-30T12:44:42Z
