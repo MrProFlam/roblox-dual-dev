@@ -1,17 +1,18 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T14:10:25Z",
-  "phase": "claiming",
+  "updatedAt": "2026-11-30T14:11:17Z",
+  "phase": "linting",
   "currentTask": "[SERVER] Lune tests for server pure helpers",
-  "lastAction": "Claimed tasks/todo/010-server-tests.md and moved it to tasks/in-progress/.",
+  "lastAction": "Added CostMath and config.spec.luau; UpgradeService now uses the tested cost formula. 35/35 server specs pass via local runner; selene and stylua clean. Full runner still broken (integrator task 020).",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
+    { "ts": "2026-11-30T14:00:21Z", "phase": "claiming", "message": "Claimed [SERVER] Player health, death, respawn, and GameState broadcast" },
     { "ts": "2026-11-30T14:01:52Z", "phase": "blocked", "message": "Task 009 implementation committed; blocked on integrator task 020" },
-    { "ts": "2026-11-30T14:05:06Z", "phase": "heartbeat", "message": "Heartbeat — nine PC1 tasks claimed and blocked; phase stays blocked" },
     { "ts": "2026-11-30T14:10:08Z", "phase": "pulling", "message": "New worker run; pull OK; moving to final task 010" },
-    { "ts": "2026-11-30T14:10:25Z", "phase": "claiming", "message": "Claimed [SERVER] Lune tests for server pure helpers" }
+    { "ts": "2026-11-30T14:10:25Z", "phase": "claiming", "message": "Claimed [SERVER] Lune tests for server pure helpers" },
+    { "ts": "2026-11-30T14:11:17Z", "phase": "linting", "message": "35/35 server specs pass; selene/stylua clean; full runner still broken" }
   ]
 }

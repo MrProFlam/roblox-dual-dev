@@ -11,6 +11,7 @@ local DataService = require(script.Parent.DataService)
 local WaveService = require(script.Parent.WaveService)
 local GameState = require(script.Parent.Parent.util.GameState)
 local UpgradeValidation = require(script.Parent.Parent.util.UpgradeValidation)
+local CostMath = require(script.Parent.Parent.util.CostMath)
 
 local UpgradeService = {}
 local started = false
@@ -48,7 +49,7 @@ function UpgradeService.HandleRequest(player, request)
 
 	local ranks = if request.category == Enums.UpgradeCategory.Powers then data.powerRanks else data.baseUpgrades
 	local rank = ranks[request.key] or 0
-	local cost = Config.UpgradeCost(request.category, request.key, rank)
+	local cost = CostMath.Cost(def.BaseCost, def.Growth, rank, def.Max)
 	if not cost then
 		reject(player, "That upgrade is already maxed.")
 		return false
