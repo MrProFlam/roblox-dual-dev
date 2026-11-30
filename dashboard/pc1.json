@@ -1,10 +1,10 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:31:53Z",
+  "updatedAt": "2026-11-30T13:35:05Z",
   "phase": "blocked",
   "currentTask": "[SERVER] Upgrade request validation and purchase",
-  "lastAction": "UpgradeService committed as 0098cc2. Blocked only by shared Lune runner bug (integrator task 020); 20/20 server specs pass locally.",
+  "lastAction": "Heartbeat: tasks 001-005 still claimed and blocked on integrator task 020. Phase stays blocked, not idle. PC2 has claimed [CLIENT] 016.",
   "lastCommit": "0098cc2",
   "blocked": true,
   "error": "Lune runner cannot load any spec files (tests/init.luau uses ./tests/ prefix and .luau suffix)",
@@ -12,6 +12,7 @@
     { "ts": "2026-11-30T13:30:13Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 005" },
     { "ts": "2026-11-30T13:30:27Z", "phase": "claiming", "message": "Claimed [SERVER] Upgrade request validation and purchase" },
     { "ts": "2026-11-30T13:31:33Z", "phase": "linting", "message": "20/20 server specs pass; selene/stylua clean; full runner still broken" },
-    { "ts": "2026-11-30T13:31:53Z", "phase": "blocked", "message": "Task 005 implementation committed; blocked on integrator task 020" }
+    { "ts": "2026-11-30T13:31:53Z", "phase": "blocked", "message": "Task 005 implementation committed; blocked on integrator task 020" },
+    { "ts": "2026-11-30T13:35:05Z", "phase": "heartbeat", "message": "Heartbeat — five PC1 tasks claimed and blocked; phase stays blocked" }
   ]
 }
