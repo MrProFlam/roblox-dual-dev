@@ -1,14 +1,14 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T00:00:00Z",
+  "updatedAt": "2026-11-30T12:21:29Z",
   "phase": "idle",
   "currentTask": null,
-  "lastAction": "Awaiting first worker run. The worker overwrites this file on every step.",
+  "lastAction": "Automations installed. Worker triggers every 10 minutes, heartbeat every 5 minutes. Toolchain verified: selene, stylua, lune, rojo all present.",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
-    { "ts": "2026-11-30T00:00:00Z", "phase": "idle", "message": "Dashboard initialized" }
+    { "ts": "2026-11-30T12:21:29Z", "phase": "idle", "message": "PC1 setup complete; awaiting first /pc1 worker run" }
   ]
 }
