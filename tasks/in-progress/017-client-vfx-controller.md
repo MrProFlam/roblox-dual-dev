@@ -15,3 +15,5 @@ Visual feedback for combat driven by server events.
 
 ## Notes
 Depends on 011, 016. Use built-in particles and sounds only.
+Claimed-by: PC2
+Claimed-at: 2026-11-30T13:41:23Z
