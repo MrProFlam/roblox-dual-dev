@@ -1,8 +1,8 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T14:07:59Z",
-  "phase": "done",
+  "updatedAt": "2026-11-30T14:10:28Z",
+  "phase": "idle",
   "currentTask": null,
   "lastAction": "Completed [CLIENT] Lune tests; pushed d0af111.",
   "lastCommit": "d0af111",
@@ -54,6 +54,7 @@
     { "ts": "2026-11-30T14:02:50Z", "phase": "claiming", "message": "Claimed [CLIENT] Lune tests (019)" },
     { "ts": "2026-11-30T14:04:45Z", "phase": "linting", "message": "format.spec.luau added; 63 tests pass across 18 spec files" },
     { "ts": "2026-11-30T14:06:58Z", "phase": "linting", "message": "heartbeat" },
-    { "ts": "2026-11-30T14:07:59Z", "phase": "done", "message": "Completed [CLIENT] 019; moved to tasks/done" }
+    { "ts": "2026-11-30T14:07:59Z", "phase": "done", "message": "Completed [CLIENT] 019; moved to tasks/done" },
+    { "ts": "2026-11-30T14:10:28Z", "phase": "idle", "message": "heartbeat" }
   ]
 }
