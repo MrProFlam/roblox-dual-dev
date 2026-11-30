@@ -12,6 +12,8 @@ This project is split across two PCs and two AI agents. Read this before doing a
 - **Lint gates the commit.** `selene` and `stylua --check` must pass on your files before you commit. Add Lune tests for logic that can be tested.
 - **Never commit secrets or binaries.** No `.env`, tokens, credentials, `.rbxl`, or `.rbxlx`. See `.gitignore`.
 - **Report blockers.** If stuck, leave the task in `tasks/in-progress/` with a `Blocked:` line, commit, push, and explain.
+- **Dashboard is mandatory.** PC1 writes only `dashboard/pc1.json`; PC2 writes only `dashboard/pc2.json`. Update at the start of every run, after every loop step, and on any error/blocker *before* stopping. Never skip or batch updates.
+- **Free subagents are allowed.** Child agents may be used for isolation or parallel work, but they inherit these exact lane restrictions and must never edit shared, dashboard-other-PC, or other-lane files.
 
 ## Conventions
 

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dual-PC Agent Dashboard</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #141924;
+    --line: #263044;
+    --text: #e8edf6;
+    --muted: #8b97ad;
+    --pc1: #4da3ff;
+    --pc2: #ff6b5e;
+    --ok: #46d39a;
+    --warn: #ffc857;
+    --bad: #ff5364;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px;
+    background: var(--bg); color: var(--text);
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  header { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: .3px; }
+  .sub { color: var(--muted); font-size: 12px; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+  .dot.live { background: var(--ok); }
+  .dot.dead { background: var(--bad); }
+  .banner {
+    background: #2a1620; color: #ffb4bd; border: 1px solid #5a2333;
+    padding: 8px 12px; border-radius: 6px; margin-bottom: 16px; display: none;
+  }
+  .banner.show { display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 18px; position: relative; overflow: hidden;
+  }
+  .card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; }
+  .card.pc1::before { background: var(--pc1); }
+  .card.pc2::before { background: var(--pc2); }
+  .card.stale { border-color: #6d2b34; }
+  .card.stale::after {
+    content: "STALE"; position: absolute; right: 14px; top: 14px;
+    color: var(--bad); font-size: 11px; font-weight: 700; letter-spacing: 1px;
+  }
+  .name { font-size: 17px; font-weight: 700; }
+  .role { color: var(--muted); font-size: 12px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block; padding: 3px 10px; border-radius: 999px;
+    font-size: 12px; font-weight: 600; background: #223049; color: #bcd6ff;
+    margin-bottom: 12px;
+  }
+  .badge.done { background: #163b2c; color: var(--ok); }
+  .badge.error, .badge.blocked { background: #3d1c24; color: #ff9aa6; }
+  .badge.idle { background: #2a2e3a; color: var(--muted); }
+  dl { margin: 0 0 14px; }
+  dt { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .6px; margin-top: 8px; }
+  dd { margin: 2px 0 0; word-break: break-word; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: #cfe0ff; }
+  .age { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .age.old { color: var(--bad); font-weight: 600; }
+  .events { border-top: 1px solid var(--line); padding-top: 10px; }
+  .events h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .7px; color: var(--muted); margin: 0 0 8px; }
+  ol { list-style: none; margin: 0; padding: 0; max-height: 260px; overflow-y: auto; }
+  li { display: flex; gap: 8px; padding: 4px 0; border-bottom: 1px solid #1d2432; font-size: 12px; }
+  li time { color: var(--muted); flex: 0 0 62px; font-family: ui-monospace, Consolas, monospace; }
+  li .msg { flex: 1; }
+  li .ph { color: var(--muted); font-size: 11px; }
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 20px; color: var(--muted); font-size: 11px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Dual-PC Agent Dashboard</h1>
+  <span class="sub"><span id="conn" class="dot dead"></span><span id="connText">connecting…</span></span>
+  <span class="sub" id="refreshed"></span>
+</header>
+<div class="banner" id="banner"></div>
+<div class="grid" id="grid"></div>
+<footer>Auto-refresh every 5 seconds. Last-known-state feed — a card turns STALE after 15 minutes without an update.</footer>
+
+<script>
+const REPO = 'MrProFlam/roblox-dual-dev';
+const RAW = 'https://raw.githubusercontent.com/' + REPO + '/main/dashboard/';
+const API = 'https://api.github.com/repos/' + REPO + '/contents/dashboard/';
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function ageText(iso) {
+  const t = Date.parse(iso);
+  if (!isFinite(t)) return { text: 'unknown', secs: Infinity };
+  const s = Math.max(0, Math.floor((Date.now() - t) / 1000));
+  let text;
+  if (s < 60) text = s + 's ago';
+  else if (s < 3600) text = Math.floor(s / 60) + 'm ago';
+  else if (s < 86400) text = Math.floor(s / 3600) + 'h ago';
+  else text = Math.floor(s / 86400) + 'd ago';
+  return { text, secs: s };
+}
+
+async function getJson(url) {
+  const r = await fetch(url, { cache: 'no-store' });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return await r.json();
+}
+
+async function fetchStatus(device) {
+  const bust = '?ts=' + Date.now();
+  if (device === 'pc1') {
+    try { return await getJson('pc1.json' + bust); } catch (e) { /* fall through */ }
+  }
+  try { return await getJson(RAW + device + '.json' + bust); } catch (e) { /* fall through */ }
+  try {
+    const j = await getJson(API + device + '.json?ref=main&ts=' + Date.now());
+    const bin = atob(String(j.content).replace(/\s/g, ''));
+    const txt = decodeURIComponent(escape(bin));
+    return JSON.parse(txt);
+  } catch (e) { return null; }
+}
+
+function renderCard(device, s) {
+  const name = device.toUpperCase();
+  let html = '<section class="card ' + device + '">';
+  html += '<div class="name">' + name + '</div>';
+  html += '<div class="role">' + esc(s.role || (device === 'pc1' ? 'server' : 'client')) + ' worker</div>';
+  if (!s || !s.phase) {
+    html += '<span class="badge idle">NO DATA</span><p class="empty">No status file could be read from this PC or from GitHub yet.</p></section>';
+    return html;
+  }
+  const phase = esc(s.phase);
+  const cls = ['done','error','blocked','idle'].includes(s.phase) ? s.phase : '';
+  html += '<span class="badge ' + cls + '">' + phase + '</span>';
+  const age = ageText(s.updatedAt);
+  const stale = age.secs > 900 || s.blocked === true || s.phase === 'error';
+  if (stale) html = html.replace('<section class="card ', '<section class="card stale ');
+  html += '<dl>';
+  html += '<dt>Current task</dt><dd>' + (s.currentTask ? esc(s.currentTask) : '<span class="empty">none</span>') + '</dd>';
+  html += '<dt>Last action</dt><dd>' + esc(s.lastAction || '') + '</dd>';
+  html += '<dt>Last commit</dt><dd>' + (s.lastCommit ? '<code>' + esc(s.lastCommit) + '</code>' : '<span class="empty">none</span>') + '</dd>';
+  if (s.error) html += '<dt>Error</dt><dd style="color:var(--bad)">' + esc(s.error) + '</dd>';
+  html += '</dl>';
+  html += '<div class="age' + (age.secs > 900 ? ' old' : '') + '">Updated ' + esc(age.text) + '</div>';
+  html += '<div class="events"><h2>Activity</h2><ol>';
+  const evs = Array.isArray(s.events) ? s.events.slice(-12).reverse() : [];
+  if (!evs.length) html += '<li><span class="msg empty">No events recorded</span></li>';
+  for (const e of evs) {
+    const t = ageText(e.ts);
+    const short = t.text === 'unknown' ? (e.ts ? String(e.ts).slice(11,19) : '--:--:--') : t.text;
+    html += '<li><time>' + esc(short) + '</time><span class="ph">' + esc(e.phase || '') + '</span><span class="msg">' + esc(e.message || '') + '</span></li>';
+  }
+  html += '</ol></div></section>';
+  return html;
+}
+
+async function refresh() {
+  const [p1, p2] = await Promise.all([fetchStatus('pc1'), fetchStatus('pc2')]);
+  document.getElementById('grid').innerHTML = renderCard('pc1', p1) + renderCard('pc2', p2);
+  const ok = !!(p1 && p2);
+  const conn = document.getElementById('conn');
+  conn.className = 'dot ' + (ok ? 'live' : 'dead');
+  document.getElementById('connText').textContent = ok ? 'both agents reporting' : 'some agents unreachable';
+  document.getElementById('refreshed').textContent = 'refreshed ' + new Date().toLocaleTimeString();
+  const banner = document.getElementById('banner');
+  if (!ok) {
+    banner.classList.add('show');
+    banner.textContent = 'Could not read ' + (!p1 ? 'PC1 ' : '') + (!p2 ? 'PC2 ' : '') + 'status. Check that the worker is running and its JSON has been pushed. Viewing local files via file:// may be blocked by the browser — try GitHub Pages or a local HTTP server.';
+  } else {
+    banner.classList.remove('show');
+  }
+}
+
+refresh();
+setInterval(refresh, 5000);
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 A game-agnostic Rojo project designed for two PCs, each with its own AI agent, working in parallel and syncing through GitHub.
 
-**Game concept:** not yet defined — fill in `SPEC.md` before claiming tasks.
+**Game concept:** solo-player, PvE, R15-only Superhero Tycoon. Full design, hero roster, formulas, and acceptance criteria are in `SPEC.md`. The shared contract in `src/Shared/**` and `src/Remotes/**` is frozen — build against it, don't edit it.
 
 ## Ownership map
 
@@ -11,6 +11,8 @@ A game-agnostic Rojo project designed for two PCs, each with its own AI agent, w
 | PC1 (server) | `/pc1` | `src/Server/**`, `tests/server/**` | `src/Shared/**`, `SPEC.md` |
 | PC2 (client) | `/pc2` | `src/Client/**`, `src/Gui/**`, `tests/client/**` | `src/Shared/**`, `SPEC.md` |
 | Integrator (you) | manual | `default.project.json`, `src/Shared/**`, `src/Remotes/**`, `SPEC.md` | everything |
+| PC1 status | `/pc1` | `dashboard/pc1.json` | — |
+| PC2 status | `/pc2` | `dashboard/pc2.json` | — |
 
 The two agents never edit the same files. The server/client contract lives in `src/Shared` and `src/Remotes` and is **frozen** until you change it as integrator.
 
@@ -52,6 +54,12 @@ On PC1, in OpenCode: `/pc1`
 On PC2, in OpenCode: `/pc2`
 
 Each run handles exactly **one** task. To make it continuous, set up an OpenCode automation on each PC with a cron trigger (for example every 10 minutes) whose prompt is simply `/pc1` or `/pc2`. See `prompts/README.md`.
+
+Both agents are explicitly allowed to spawn free child subagents for work that benefits from isolation (diff review, API research, test writing, exploration). Subagents inherit the same lane restrictions.
+
+## Live dashboard (view both agents from PC1)
+
+Open `dashboard/index.html` in a browser on PC1. It refreshes every 5 seconds and shows both agents' phase, current task, last action, last commit, and a rolling activity feed. PC1 reads its own status locally; PC2's status comes from GitHub. Cards turn STALE after 15 minutes without an update. See `dashboard/README.md`.
 
 ## Task flow
 

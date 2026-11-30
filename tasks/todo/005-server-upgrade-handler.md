@@ -1,0 +1,17 @@
+# [SERVER] Upgrade request validation and purchase
+
+Owner: SERVER
+Priority: high
+
+## Goal
+Handle `RequestUpgrade` with strict server-side validation and cost deduction.
+
+## Acceptance criteria
+- [ ] Only categories `Base`/`Powers` and keys present in `Config.Upgrade` are accepted.
+- [ ] Cost comes only from `Config.UpgradeCost(category, key, rank)`; never from client data.
+- [ ] Reject if player lacks cash, rank is maxed, or slot is not unlocked (Powers).
+- [ ] On success: deduct cash, increment rank in `PlayerData`, save, fire `CashChanged` and `StateUpdated`.
+- [ ] `tests/server/upgrade-handler.spec.luau` covers max rank, insufficient cash, and unknown key.
+
+## Notes
+Depends on 001. Do not trust any number in `UpgradeRequest` other than `category` and `key`.

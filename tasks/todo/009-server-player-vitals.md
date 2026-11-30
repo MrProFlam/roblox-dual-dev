@@ -1,0 +1,16 @@
+# [SERVER] Player health, death, respawn, and GameState broadcast
+
+Owner: SERVER
+Priority: high
+
+## Goal
+Track player vitals and keep every client's `GameState` current.
+
+## Acceptance criteria
+- [ ] `PlayerVitals` fires health/maxHealth; server owns health and applies enemy damage.
+- [ ] On death: enter `Dead` phase, wait `Config.RespawnSeconds`, respawn at base with full health.
+- [ ] `StateUpdated` fires whenever cash, phase, wave, hero, ranks, or health changes.
+- [ ] `GetState` RemoteFunction returns a complete `GameState` for late joiners.
+
+## Notes
+Depends on 001, 003.

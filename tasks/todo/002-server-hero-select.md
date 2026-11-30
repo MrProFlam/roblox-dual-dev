@@ -1,0 +1,16 @@
+# [SERVER] Hero selection handler
+
+Owner: SERVER
+Priority: high
+
+## Goal
+Handle `SelectHero`: validate the hero id, persist it, and broadcast the resulting `GameState`.
+
+## Acceptance criteria
+- [ ] Only ids in `src/Shared/heroes.luau` are accepted; invalid ids are rejected with an `Announcement` kind `info`.
+- [ ] A player cannot change hero after one is saved (unless `/resetdata` was used).
+- [ ] On success: save via DataService, fire `StateUpdated`, fire `PhaseChanged(Prep)`, and start the prep countdown via WaveService.
+- [ ] Cosmetic style is applied through a server-side hook that the client animation controller can read from `GameState.hero`.
+
+## Notes
+Depends on task 001. Keep validation pure so it can be unit tested.

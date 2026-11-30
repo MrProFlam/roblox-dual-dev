@@ -24,6 +24,39 @@ You are the CLIENT agent on PC2 in a two-PC Roblox project. Read `AGENTS.md` and
 10. Move the task to `tasks/done/`, append `Completed-by: PC2` and a one-line summary. Commit and push that too.
 11. Report what you changed and stop. Do not start a second task in this run.
 
+## Free subagents (allowed)
+
+You may spawn free child subagents (`explore` / `general`) whenever a step benefits from isolation or parallel work — for example reviewing your own diff, researching a Roblox API, writing tests, or exploring unfamiliar code. Use `subagent: true` where appropriate. Any subagent you spawn inherits your lane restrictions: explicitly tell it which files it may edit. Never spawn one for a trivial step, and never let it touch `src/Shared/**`, `src/Remotes/**`, `dashboard/pc1.json`, or any of PC1's files.
+
+## Dashboard — update every step, no exceptions
+
+`dashboard/pc2.json` is your status file. You are the only writer. Update it (overwrite the whole file):
+
+- at the very start of every run — including when there is no task (phase `idle`),
+- after each numbered step above (phases `pulling`, `claiming`, `implementing`, `linting`, `committing`, `pushing`, `done`),
+- immediately on any error or blocker (phase `blocked` or `error`) **before** you stop.
+
+Never skip an update, never batch them at the end, and never leave the previous run's status in place. Schema:
+
+```json
+{
+  "device": "PC2",
+  "role": "client",
+  "updatedAt": "<UTC ISO-8601, e.g. 2026-11-30T12:34:56Z>",
+  "phase": "implementing",
+  "currentTask": "[CLIENT] Short title or null",
+  "lastAction": "One sentence about what just happened",
+  "lastCommit": "<short sha> or null",
+  "blocked": false,
+  "error": null,
+  "events": [
+    { "ts": "<UTC ISO-8601>", "phase": "claiming", "message": "Claimed [CLIENT] ..." }
+  ]
+}
+```
+
+Keep `events` to the most recent 50 entries (newest last). `updatedAt` must change on every write, even a heartbeat. Commit the status file together with the related work; before pushing run `git pull --ff-only origin main` once and retry once if rejected. A separate heartbeat automation may refresh only `updatedAt` and append a `heartbeat` event.
+
 ## Hard rules
 
 - Never commit `.env`, credentials, tokens, `.rbxl`, or `.rbxlx`.
