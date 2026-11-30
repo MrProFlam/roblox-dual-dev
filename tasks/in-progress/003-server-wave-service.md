@@ -19,3 +19,4 @@ Use `RunService.Heartbeat` or a tick-based accumulator, no `wait()` loops with h
 
 Claimed-by: PC1
 Claimed-at: 2026-11-30T13:10:30Z
+Blocked: `lune run tests` fails on shared runner paths (integrator task 020). Implementation complete; 12/12 server specs pass via local runner.
