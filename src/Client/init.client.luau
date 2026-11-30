@@ -5,12 +5,16 @@ local Players = game:GetService("Players")
 
 local controllers = script.Parent:WaitForChild("controllers")
 local StateController = require(controllers:WaitForChild("StateController"))
-local format = require(controllers:WaitForChild("util"):WaitForChild("format"))
+local util = controllers:WaitForChild("util")
+local format = require(util:WaitForChild("format"))
+local upgrade = require(util:WaitForChild("upgrade"))
 
 local playerGui = Players.LocalPlayer:WaitForChild("PlayerGui")
 local HeroSelectGui = require(playerGui:WaitForChild("HeroSelectGui"))
 local HudGui = require(playerGui:WaitForChild("HudGui"))
+local UpgradeGui = require(playerGui:WaitForChild("UpgradeGui"))
 
 StateController.Start()
 HeroSelectGui.Start(StateController)
 HudGui.Start(StateController, format)
+UpgradeGui.Start(StateController, upgrade)
