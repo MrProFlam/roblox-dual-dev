@@ -13,18 +13,24 @@
     },
     "ServerScriptService": {
       "$className": "ServerScriptService",
-      "$path": "src/Server"
+      "Server": {
+        "$path": "src/Server"
+      }
     },
     "StarterPlayer": {
       "$className": "StarterPlayer",
       "StarterPlayerScripts": {
         "$className": "StarterPlayerScripts",
-        "$path": "src/Client"
+        "Client": {
+          "$path": "src/Client"
+        }
       }
     },
     "StarterGui": {
       "$className": "StarterGui",
-      "$path": "src/Gui"
+      "Gui": {
+        "$path": "src/Gui"
+      }
     }
   }
 }
