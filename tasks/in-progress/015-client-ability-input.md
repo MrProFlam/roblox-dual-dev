@@ -14,3 +14,5 @@ Translate keyboard input into remote intents and local cooldown tracking.
 
 ## Notes
 Depends on 011. Keep cooldown math in a pure helper for tests.
+Claimed-by: PC2
+Claimed-at: 2026-11-30T13:26:06Z
