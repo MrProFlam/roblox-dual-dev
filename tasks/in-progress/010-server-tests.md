@@ -13,3 +13,6 @@ Cover the deterministic server logic so wave/upgrade math is safe to tune.
 
 ## Notes
 Depends on 003, 005. Test Config directly — it is shared and readonly.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T14:10:25Z
