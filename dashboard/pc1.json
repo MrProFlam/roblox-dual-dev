@@ -1,17 +1,17 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T14:20:10Z",
+  "updatedAt": "2026-11-30T14:25:06Z",
   "phase": "idle",
   "currentTask": null,
-  "lastAction": "No [SERVER] tasks available in tasks/todo/. Pull OK. All 10 server tasks are implemented but remain blocked in tasks/in-progress/ on integrator task 020; worker is idle.",
+  "lastAction": "Heartbeat: no active task is being worked. 10 server tasks remain in in-progress but blocked on integrator task 020; phase stays idle.",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
-    { "ts": "2026-11-30T14:10:08Z", "phase": "pulling", "message": "Final server task claimed and implemented" },
     { "ts": "2026-11-30T14:11:35Z", "phase": "blocked", "message": "Task 010 committed; all 10 tasks blocked on integrator task 020" },
     { "ts": "2026-11-30T14:15:05Z", "phase": "heartbeat", "message": "Heartbeat — all 10 server tasks claimed and blocked; worker has no tasks left" },
-    { "ts": "2026-11-30T14:20:10Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle pending integrator task 020" }
+    { "ts": "2026-11-30T14:20:10Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle pending integrator task 020" },
+    { "ts": "2026-11-30T14:25:06Z", "phase": "heartbeat", "message": "Heartbeat — idle; 10 tasks remain blocked in backlog on integrator task 020" }
   ]
 }
