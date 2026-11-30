@@ -18,3 +18,4 @@ Depends on 001, 005. Keep the pure payout formula testable.
 
 Claimed-by: PC1
 Claimed-at: 2026-11-30T13:20:30Z
+Blocked: `lune run tests` fails on shared runner paths (integrator task 020). Implementation complete; 16/16 server specs pass via local runner.
