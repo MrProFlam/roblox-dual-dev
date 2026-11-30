@@ -5,7 +5,12 @@ local Players = game:GetService("Players")
 
 local controllers = script.Parent:WaitForChild("controllers")
 local StateController = require(controllers:WaitForChild("StateController"))
-local HeroSelectGui = require(Players.LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("HeroSelectGui"))
+local format = require(controllers:WaitForChild("util"):WaitForChild("format"))
+
+local playerGui = Players.LocalPlayer:WaitForChild("PlayerGui")
+local HeroSelectGui = require(playerGui:WaitForChild("HeroSelectGui"))
+local HudGui = require(playerGui:WaitForChild("HudGui"))
 
 StateController.Start()
 HeroSelectGui.Start(StateController)
+HudGui.Start(StateController, format)
