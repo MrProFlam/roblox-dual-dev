@@ -15,3 +15,6 @@ Enemy classes built from Roblox parts with chase/attack AI and health.
 
 ## Notes
 Depends on 003. No external assets — parts only.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T13:57:50Z
