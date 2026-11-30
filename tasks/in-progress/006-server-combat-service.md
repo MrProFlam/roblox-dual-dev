@@ -15,3 +15,6 @@ Server-authoritative melee combat with clear hit feedback.
 
 ## Notes
 Depends on 001, 007, 008. Implement the hitbox test helper as a pure function where possible.
+
+Claimed-by: PC1
+Claimed-at: 2026-11-30T13:40:30Z
