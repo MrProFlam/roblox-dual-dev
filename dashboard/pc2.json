@@ -1,7 +1,7 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T12:29:18Z",
+  "updatedAt": "2026-11-30T12:35:07Z",
   "phase": "idle",
   "currentTask": null,
   "lastAction": "Worker setup complete; awaiting first [CLIENT] task.",
@@ -10,6 +10,7 @@
   "error": null,
   "events": [
     { "ts": "2026-11-30T00:00:00Z", "phase": "idle", "message": "Dashboard initialized" },
-    { "ts": "2026-11-30T12:29:18Z", "phase": "idle", "message": "Worker setup complete; awaiting first [CLIENT] task" }
+    { "ts": "2026-11-30T12:29:18Z", "phase": "idle", "message": "Worker setup complete; awaiting first [CLIENT] task" },
+    { "ts": "2026-11-30T12:35:07Z", "phase": "idle", "message": "heartbeat" }
   ]
 }
