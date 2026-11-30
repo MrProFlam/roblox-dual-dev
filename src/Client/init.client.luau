@@ -13,6 +13,7 @@ local StateController = require(controllers:WaitForChild("StateController"))
 local InputController = require(controllers:WaitForChild("InputController"))
 local AnimationController = require(controllers:WaitForChild("AnimationController"))
 local VFXController = require(controllers:WaitForChild("VFXController"))
+local BaseVisualController = require(controllers:WaitForChild("BaseVisualController"))
 
 local util = controllers:WaitForChild("util")
 local format = require(util:WaitForChild("format"))
@@ -20,6 +21,7 @@ local upgrade = require(util:WaitForChild("upgrade"))
 local cooldown = require(util:WaitForChild("cooldown"))
 local animation = require(util:WaitForChild("animation"))
 local vfx = require(util:WaitForChild("vfx"))
+local baseVisual = require(util:WaitForChild("baseVisual"))
 
 local playerGui = Players.LocalPlayer:WaitForChild("PlayerGui")
 local HeroSelectGui = require(playerGui:WaitForChild("HeroSelectGui"))
@@ -44,3 +46,4 @@ InputController.Start({
 
 AnimationController.Start(StateController, animation)
 VFXController.Start(StateController, vfx)
+BaseVisualController.Start(StateController, baseVisual)
