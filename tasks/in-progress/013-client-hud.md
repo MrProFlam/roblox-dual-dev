@@ -14,3 +14,5 @@ A persistent HUD rendering all values from `GameState`.
 
 ## Notes
 Depends on 011. Pure formatting helpers go in `src/Client/util/format.luau` and get Lune tests.
+Claimed-by: PC2
+Claimed-at: 2026-11-30T13:06:01Z
