@@ -15,3 +15,5 @@ First-join hero selection UI with four cards and confirm.
 
 ## Notes
 Depends on 011. Use only built-in UI elements.
+Claimed-by: PC2
+Claimed-at: 2026-11-30T12:50:36Z
