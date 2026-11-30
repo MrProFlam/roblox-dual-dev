@@ -15,6 +15,10 @@ local CombatService = require(services:WaitForChild("CombatService"))
 local AbilityService = require(services:WaitForChild("AbilityService"))
 local EnemyService = require(services:WaitForChild("EnemyService"))
 local PlayerVitals = require(services:WaitForChild("PlayerVitals"))
+local WorldService = require(services:WaitForChild("WorldService"))
+
+-- Build the world before spawning anything that stands on it.
+WorldService.Start()
 
 DataService.Start()
 HeroService.Start()
