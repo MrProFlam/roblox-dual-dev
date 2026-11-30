@@ -13,3 +13,5 @@ Cover formatting and cooldown math without requiring Roblox services.
 
 ## Notes
 Depends on 013, 015. Keep helpers free of `game` references so Lune can run them.
+Claimed-by: PC2
+Claimed-at: 2026-11-30T14:02:50Z
