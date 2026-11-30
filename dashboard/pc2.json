@@ -1,11 +1,11 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T13:08:15Z",
-  "phase": "linting",
-  "currentTask": "[CLIENT] HUD: health, cash, wave, timer, level, skill bar",
-  "lastAction": "Implemented HudGui + format helpers; selene clean, 20 Lune tests pass, stylua clean.",
-  "lastCommit": "242c4ac",
+  "updatedAt": "2026-11-30T13:08:53Z",
+  "phase": "done",
+  "currentTask": null,
+  "lastAction": "Completed [CLIENT] HUD; pushed c2349ce.",
+  "lastCommit": "c2349ce",
   "blocked": false,
   "error": null,
   "events": [
@@ -24,6 +24,7 @@
     { "ts": "2026-11-30T13:04:22Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:05:10Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:06:01Z", "phase": "claiming", "message": "Claimed [CLIENT] HUD (013)" },
-    { "ts": "2026-11-30T13:08:15Z", "phase": "linting", "message": "HUD implementation complete; 20 tests pass, lint clean" }
+    { "ts": "2026-11-30T13:08:15Z", "phase": "linting", "message": "HUD implementation complete; 20 tests pass, lint clean" },
+    { "ts": "2026-11-30T13:08:53Z", "phase": "done", "message": "Completed [CLIENT] 013; moved to tasks/done" }
   ]
 }
