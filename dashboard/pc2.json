@@ -1,10 +1,10 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T13:50:19Z",
-  "phase": "idle",
-  "currentTask": null,
-  "lastAction": "Completed [CLIENT] VFX and hit feedback; pushed 4c37bab.",
+  "updatedAt": "2026-11-30T13:51:25Z",
+  "phase": "claiming",
+  "currentTask": "[CLIENT] Visible base tier upgrades",
+  "lastAction": "Claimed 018-client-tycoon-visuals.md and moved it to tasks/in-progress.",
   "lastCommit": "4c37bab",
   "blocked": false,
   "error": null,
@@ -45,6 +45,7 @@
     { "ts": "2026-11-30T13:43:41Z", "phase": "linting", "message": "VFX controller complete; 45 tests pass, lint clean" },
     { "ts": "2026-11-30T13:44:34Z", "phase": "done", "message": "Completed [CLIENT] 017; moved to tasks/done" },
     { "ts": "2026-11-30T13:45:20Z", "phase": "idle", "message": "heartbeat" },
-    { "ts": "2026-11-30T13:50:19Z", "phase": "idle", "message": "heartbeat" }
+    { "ts": "2026-11-30T13:50:19Z", "phase": "idle", "message": "heartbeat" },
+    { "ts": "2026-11-30T13:51:25Z", "phase": "claiming", "message": "Claimed [CLIENT] Visible base tier upgrades (018)" }
   ]
 }
