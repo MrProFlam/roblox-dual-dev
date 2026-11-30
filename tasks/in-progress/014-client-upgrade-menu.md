@@ -15,3 +15,5 @@ Menu opened with U, with two tabs and purchase buttons.
 
 ## Notes
 Depends on 011, 013. Never send cost or rank from the client.
+Claimed-by: PC2
+Claimed-at: 2026-11-30T13:10:48Z
