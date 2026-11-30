@@ -1,10 +1,10 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:40:25Z",
-  "phase": "claiming",
+  "updatedAt": "2026-11-30T13:41:51Z",
+  "phase": "linting",
   "currentTask": "[SERVER] CombatService: Punch hitbox, damage, knockback, feedback",
-  "lastAction": "Claimed tasks/todo/006-server-combat-service.md and moved it to tasks/in-progress/.",
+  "lastAction": "CombatService implemented with server-side punch cone, cooldown, rank-scaled damage, knockback, HitFeedback and AbilityActivated. 23/23 server specs pass via local runner; selene and stylua clean. Full runner still broken (integrator task 020).",
   "lastCommit": null,
   "blocked": false,
   "error": null,
@@ -12,6 +12,7 @@
     { "ts": "2026-11-30T13:31:53Z", "phase": "blocked", "message": "Task 005 implementation committed; blocked on integrator task 020" },
     { "ts": "2026-11-30T13:35:05Z", "phase": "heartbeat", "message": "Heartbeat — five PC1 tasks claimed and blocked; phase stays blocked" },
     { "ts": "2026-11-30T13:40:13Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 006" },
-    { "ts": "2026-11-30T13:40:25Z", "phase": "claiming", "message": "Claimed [SERVER] CombatService: Punch hitbox, damage, knockback, feedback" }
+    { "ts": "2026-11-30T13:40:25Z", "phase": "claiming", "message": "Claimed [SERVER] CombatService: Punch hitbox, damage, knockback, feedback" },
+    { "ts": "2026-11-30T13:41:51Z", "phase": "linting", "message": "23/23 server specs pass; selene/stylua clean; full runner still broken" }
   ]
 }
