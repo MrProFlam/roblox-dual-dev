@@ -1,17 +1,18 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T14:50:15Z",
+  "updatedAt": "2026-11-30T14:55:07Z",
   "phase": "idle",
   "currentTask": null,
-  "lastAction": "Heartbeat: no task claimed. Queue empty; PC1 idle. Rojo project map fixed and committed so Studio sync can start.",
-  "lastCommit": "a86f582",
+  "lastAction": "Heartbeat: no task claimed. Queue empty; PC1 idle. WorldService added so Studio has a baseplate, plaza and skyline on Play (68/68 tests pass).",
+  "lastCommit": "906e5ac",
   "blocked": false,
   "error": null,
   "events": [
-    { "ts": "2026-11-30T14:30:08Z", "phase": "idle", "message": "No [SERVER] tasks available; pull OK; worker idle" },
     { "ts": "2026-11-30T14:44:55Z", "phase": "done", "message": "Integrator task 020 resolved; 66/66 tests pass; all 10 server tasks moved to done" },
     { "ts": "2026-11-30T14:45:10Z", "phase": "heartbeat", "message": "Heartbeat — idle; all tasks complete, empty queue" },
-    { "ts": "2026-11-30T14:50:15Z", "phase": "heartbeat", "message": "Heartbeat — idle; empty queue; Rojo map fixed for Studio sync" }
+    { "ts": "2026-11-30T14:50:15Z", "phase": "heartbeat", "message": "Heartbeat — idle; empty queue; Rojo map fixed for Studio sync" },
+    { "ts": "2026-11-30T14:52:57Z", "phase": "done", "message": "WorldService added: baseplate, plaza, city; 68/68 tests pass" },
+    { "ts": "2026-11-30T14:55:07Z", "phase": "heartbeat", "message": "Heartbeat — idle; empty queue" }
   ]
 }
