@@ -8,6 +8,8 @@ require(ReplicatedStorage.Remotes)
 local services = script.Parent:WaitForChild("services")
 local DataService = require(services:WaitForChild("DataService"))
 local HeroService = require(services:WaitForChild("HeroService"))
+local WaveService = require(services:WaitForChild("WaveService"))
 
 DataService.Start()
 HeroService.Start()
+WaveService.Start()

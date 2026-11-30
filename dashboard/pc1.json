@@ -1,17 +1,17 @@
 {
   "device": "PC1",
   "role": "server",
-  "updatedAt": "2026-11-30T13:10:30Z",
-  "phase": "claiming",
+  "updatedAt": "2026-11-30T13:11:55Z",
+  "phase": "linting",
   "currentTask": "[SERVER] WaveService: prep timer, waves, difficulty, announcements",
-  "lastAction": "Claimed tasks/todo/003-server-wave-service.md and moved it to tasks/in-progress/.",
+  "lastAction": "WaveService implemented with prep/wave loop, clear detection, stacking, boss scaling, and power unlocks. 12/12 server specs pass via local runner; selene and stylua clean. Full runner still broken (integrator task 020).",
   "lastCommit": null,
   "blocked": false,
   "error": null,
   "events": [
-    { "ts": "2026-11-30T13:02:16Z", "phase": "blocked", "message": "Task 002 implementation committed; blocked on integrator task 020" },
     { "ts": "2026-11-30T13:05:06Z", "phase": "heartbeat", "message": "Heartbeat — tasks 001 and 002 claimed and blocked; phase stays blocked" },
     { "ts": "2026-11-30T13:10:10Z", "phase": "pulling", "message": "New worker run; pull OK; moving to task 003" },
-    { "ts": "2026-11-30T13:10:30Z", "phase": "claiming", "message": "Claimed [SERVER] WaveService: prep timer, waves, difficulty, announcements" }
+    { "ts": "2026-11-30T13:10:30Z", "phase": "claiming", "message": "Claimed [SERVER] WaveService: prep timer, waves, difficulty, announcements" },
+    { "ts": "2026-11-30T13:11:55Z", "phase": "linting", "message": "12/12 server specs pass; selene/stylua clean; full runner still broken" }
   ]
 }
