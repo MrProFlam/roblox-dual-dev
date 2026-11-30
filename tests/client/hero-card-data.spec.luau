@@ -1,4 +1,4 @@
-local HeroCardData = require("../../src/Gui/HeroCardData.luau")
+local HeroCardData = require("../../src/Gui/HeroCardData")
 
 local function testPowerLines()
 	local powers = {

@@ -1,4 +1,4 @@
-local BaseVisual = require("../../src/Client/util/baseVisual.luau")
+local BaseVisual = require("../../src/Client/util/baseVisual")
 
 local function testTierParts()
 	local none = BaseVisual.TierParts(0)

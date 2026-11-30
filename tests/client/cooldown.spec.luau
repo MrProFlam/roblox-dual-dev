@@ -1,4 +1,4 @@
-local Cooldown = require("../../src/Client/util/cooldown.luau")
+local Cooldown = require("../../src/Client/util/cooldown")
 
 local config = { Punch = { Cooldown = 0.55 } }
 local hero = { Powers = { Slot1 = { Cooldown = 3 }, Slot2 = { Cooldown = 9 }, Ultimate = { Cooldown = 30 } } }

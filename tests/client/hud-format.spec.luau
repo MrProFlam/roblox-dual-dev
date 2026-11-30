@@ -1,4 +1,4 @@
-local Format = require("../../src/Client/util/format.luau")
+local Format = require("../../src/Client/util/format")
 
 local function testMinutesSeconds()
 	assert(Format.MinutesSeconds(300) == "5:00")

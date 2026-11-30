@@ -18,6 +18,8 @@ local function collectSpecs(directory, requirePrefix, specs)
 end
 
 local specs = {}
+-- Lune resolves require() from the project root, so keep the ./tests prefix.
+-- Dotted spec filenames must drop the ".luau" suffix before requiring.
 collectSpecs("tests", "./tests", specs)
 table.sort(specs)
 
@@ -25,9 +27,10 @@ local passed = 0
 local failed = 0
 
 for _, specPath in specs do
-	local loaded, spec = pcall(require, specPath)
+	local modulePath = specPath:gsub("%.luau$", ""):gsub("%.lua$", "")
+	local loaded, spec = pcall(require, modulePath)
 	if not loaded then
-		print(("FAIL %s: %s"):format(specPath, tostring(spec)))
+		print(("FAIL %s: %s"):format(modulePath, tostring(spec)))
 		failed += 1
 	elseif type(spec) == "table" then
 		for name, test in pairs(spec) do

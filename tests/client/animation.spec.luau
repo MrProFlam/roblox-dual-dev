@@ -1,4 +1,4 @@
-local Animation = require("../../src/Client/util/animation.luau")
+local Animation = require("../../src/Client/util/animation")
 
 local hero = {
 	Powers = {

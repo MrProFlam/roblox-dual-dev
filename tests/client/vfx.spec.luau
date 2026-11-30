@@ -1,4 +1,4 @@
-local Vfx = require("../../src/Client/util/vfx.luau")
+local Vfx = require("../../src/Client/util/vfx")
 
 local function testHeroEffects()
 	assert(Vfx.EffectForHero("AegisPrime") == "aura")

@@ -1,4 +1,4 @@
-local Format = require("../../src/Client/util/format.luau")
+local Format = require("../../src/Client/util/format")
 
 -- Countdown formatting (task 019 acceptance criteria).
 local function testCountdownFormatting()

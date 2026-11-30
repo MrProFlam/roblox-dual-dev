@@ -1,4 +1,4 @@
-local StateStore = require("../../src/Client/controllers/StateStore.luau")
+local StateStore = require("../../src/Client/controllers/StateStore")
 
 local function testGetAndSet()
 	local store = StateStore.new()

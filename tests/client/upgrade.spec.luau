@@ -1,4 +1,4 @@
-local Upgrade = require("../../src/Client/util/upgrade.luau")
+local Upgrade = require("../../src/Client/util/upgrade")
 
 local config = {
 	UpgradeCost = function(_category, key, rank)
