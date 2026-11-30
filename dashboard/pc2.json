@@ -1,11 +1,11 @@
 {
   "device": "PC2",
   "role": "client",
-  "updatedAt": "2026-11-30T13:43:41Z",
-  "phase": "linting",
-  "currentTask": "[CLIENT] VFX and hit feedback",
-  "lastAction": "Implemented VFXController (damage numbers, hit flash/shake, hero particles, enemy bars) with pure helpers; 45 tests pass.",
-  "lastCommit": "50d2298",
+  "updatedAt": "2026-11-30T13:44:34Z",
+  "phase": "done",
+  "currentTask": null,
+  "lastAction": "Completed [CLIENT] VFX and hit feedback; pushed 4c37bab.",
+  "lastCommit": "4c37bab",
   "blocked": false,
   "error": null,
   "events": [
@@ -42,6 +42,7 @@
     { "ts": "2026-11-30T13:35:07Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:40:07Z", "phase": "idle", "message": "heartbeat" },
     { "ts": "2026-11-30T13:41:23Z", "phase": "claiming", "message": "Claimed [CLIENT] VFX and hit feedback (017)" },
-    { "ts": "2026-11-30T13:43:41Z", "phase": "linting", "message": "VFX controller complete; 45 tests pass, lint clean" }
+    { "ts": "2026-11-30T13:43:41Z", "phase": "linting", "message": "VFX controller complete; 45 tests pass, lint clean" },
+    { "ts": "2026-11-30T13:44:34Z", "phase": "done", "message": "Completed [CLIENT] 017; moved to tasks/done" }
   ]
 }
